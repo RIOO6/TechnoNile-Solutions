@@ -150,19 +150,30 @@
       </div>
     </section>
 
-    <section class="contact-section section-wrap" id="contact">
-      
-      <div class="contact-panel">
-       
-        <div class="contact-copy"><div class="eyebrow"><i></i><span data-i18n="contactEyebrow">LET’S MAKE IT HAPPEN</span></div><h2 data-i18n-html="contactTitle">Have a project<br>in mind<span>?</span></h2><p data-i18n="contactIntro">Tell us what you are trying to build, connect or improve. We’ll help you identify the next step.</p><div class="contact-direct"><span class="contact-orb">↗</span><span><small data-i18n="contactDirectLabel">DIRECT CONTACT</small><b data-i18n="contactDirect">Let’s talk about your requirements</b></span></div></div>
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-heading">
+          <div class="eyebrow"><i></i><span data-i18n="contactEyebrow">LET’S TALK ABOUT YOUR NEXT STEP</span></div>
+          <h2 data-i18n="contactTitle">Get in touch</h2>
+          <p data-i18n="contactIntro">We are here to help you succeed. Tell us about your project or idea.</p>
+        </div>
+        <div class="contact-panel">
         <form class="contact-form" id="contactForm">
-          <label><span data-i18n="formName">Your name</span><input id="name" name="name" required autocomplete="name" placeholder="Name"></label>
-          <label><span data-i18n="formEmail">Email or phone</span><input id="reply" name="reply" required placeholder="How can we reach you?"></label>
-          <label><span data-i18n="formService">What do you need?</span><select id="service" name="service"><option value="Business Digitization">Business Digitization</option><option value="Digital Presence & Branding">Digital Presence & Branding</option><option value="Technology & Infrastructure">Technology & Infrastructure</option><option value="Business Improvement">Business Improvement</option><option value="Other">Other / Not sure</option></select></label>
-          <label><span data-i18n="formMessage">Project details</span><textarea id="message" name="message" rows="3" placeholder="A short description of your project..."></textarea></label>
-          <button class="button button-primary form-submit" type="submit"><span data-i18n="formSubmit">Prepare inquiry</span><b>↗</b></button>
-          <p class="form-hint" id="formHint" data-i18n="formHint">This form prepares a message using your email app or WhatsApp once contact details are configured.</p>
+          <div class="contact-fields">
+            <label><span data-i18n="formName">Full name</span><input id="name" name="name" required autocomplete="name" placeholder="Name"></label>
+            <label><span data-i18n="formEmail">Email or phone</span><input id="reply" name="reply" required placeholder="How can we reach you?"></label>
+            <label><span data-i18n="formCompany">Company</span><input id="company" name="company" autocomplete="organization"></label>
+            <label><span data-i18n="formLocation">Location</span><input id="location" name="location" autocomplete="address-level2"></label>
+            <label><span data-i18n="formWebsite">Website</span><input id="website" name="website" type="url" autocomplete="url" placeholder="https://"></label>
+            <label><span data-i18n="formService">What do you need?</span><select id="service" name="service"><option value="Business Digitization">Business Digitization</option><option value="Digital Presence & Branding">Digital Presence & Branding</option><option value="Technology & Infrastructure">Technology & Infrastructure</option><option value="Business Improvement">Business Improvement</option><option value="Other">Other / Not sure</option></select></label>
+          </div>
+          <label class="contact-message"><span data-i18n="formMessage">Tell us about your project or idea</span><textarea id="message" name="message" rows="7" placeholder="A short description of your project..."></textarea></label>
+          <div class="contact-form-actions">
+            <button class="button button-primary form-submit" type="submit"><span data-i18n="formSubmit">Prepare inquiry</span><b>↗</b></button>
+            <p class="form-hint" id="formHint" data-i18n="formHint">This form prepares a message using your email app or WhatsApp once contact details are configured.</p>
+          </div>
         </form>
+        </div>
       </div>
     </section>
   </main>

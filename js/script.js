@@ -48,8 +48,8 @@ const translations = {
     portfolioNote:"Illustrative capability previews — add real project screenshots and case studies before presenting these as completed client work.",
     processEyebrow:"HOW WE WORK",processTitle:"Clear process.<br><em>Solid delivery.</em>",processIntro:"Good technology starts with understanding the problem. We keep the process clear from the first conversation to handover.",processCta:"Tell us what you need",
     step1Title:"Understand",step1Desc:"We listen, ask the right questions and define the actual need.",step2Title:"Plan",step2Desc:"We identify the scope, specialists, resources and practical approach.",step3Title:"Build & implement",step3Desc:"The relevant team carries out the work with clear communication.",step4Title:"Handover & support",step4Desc:"We review the result, hand it over and discuss ongoing support.",
-    contactEyebrow:"LET’S MAKE IT HAPPEN",contactTitle:"Have a project<br>in mind<span>?</span>",contactIntro:"Tell us what you are trying to build, connect or improve. We’ll help you identify the next step.",
-    contactDirectLabel:"DIRECT CONTACT",contactDirect:"Let’s talk about your requirements",formName:"Your name",formEmail:"Email or phone",formService:"What do you need?",formMessage:"Project details",
+    contactEyebrow:"LET’S TALK ABOUT YOUR NEXT STEP",contactTitle:"Get in touch",contactIntro:"We are here to help you succeed. Tell us about your project or idea.",
+    formName:"Full name",formEmail:"Email or phone",formCompany:"Company",formLocation:"Location",formWebsite:"Website",formService:"What do you need?",formMessage:"Tell us about your project or idea",
     formSubmit:"Prepare inquiry",formHint:"This form prepares a message using your email app or WhatsApp once contact details are configured.",
     footerLine:"Technology that moves business forward.",footerLocation:"KHARTOUM · SUDAN",backTop:"BACK TO TOP ↑"
   },
@@ -89,8 +89,8 @@ const translations = {
     portfolioNote:"هذه نماذج توضيحية للقدرات — أضف صور مشاريع حقيقية ودراسات حالة قبل عرضها كأعمال منفذة لعملاء.",
     processEyebrow:"كيف نعمل",processTitle:"خطوات واضحة.<br><em>تنفيذ متقن.</em>",processIntro:"تبدأ التقنية الناجحة بفهم المشكلة. نحافظ على وضوح خطوات العمل من أول تواصل وحتى التسليم.",processCta:"أخبرنا بما تحتاج",
     step1Title:"نفهم احتياجك",step1Desc:"نستمع إليك ونطرح الأسئلة المناسبة لتحديد الاحتياج الفعلي.",step2Title:"نخطط",step2Desc:"نحدد نطاق العمل والمختصين والموارد والطريقة العملية للتنفيذ.",step3Title:"ننفذ",step3Desc:"يتولى الفريق المختص تنفيذ العمل مع إبقائك على اطلاع بالتقدم.",step4Title:"نسلم وندعم",step4Desc:"نراجع النتيجة ونسلم المشروع ونناقش الدعم المستمر عند الحاجة.",
-    contactEyebrow:"لنبدأ العمل",contactTitle:"هل لديك مشروع<br>في ذهنك<span>؟</span>",contactIntro:"أخبرنا بما تريد بناءه أو ربطه أو تطويره، وسنساعدك في تحديد الخطوة التالية.",
-    contactDirectLabel:"تواصل مباشر",contactDirect:"لنتحدث عن متطلبات مشروعك",formName:"الاسم",formEmail:"البريد الإلكتروني أو الهاتف",formService:"ما الخدمة التي تحتاجها؟",formMessage:"تفاصيل المشروع",
+    contactEyebrow:"لنتحدث عن خطوتك التالية",contactTitle:"تواصل معنا",contactIntro:"نحن هنا لمساعدتك على النجاح. أخبرنا عن مشروعك أو فكرتك.",
+    formName:"الاسم الكامل",formEmail:"البريد الإلكتروني أو الهاتف",formCompany:"الشركة",formLocation:"الموقع",formWebsite:"الموقع الإلكتروني",formService:"ما الخدمة التي تحتاجها؟",formMessage:"أخبرنا عن مشروعك أو فكرتك",
     formSubmit:"جهّز رسالة الاستفسار",formHint:"بعد إضافة بيانات التواصل، سيجهز النموذج رسالة عبر تطبيق البريد أو واتساب.",
     footerLine:"حلول تقنية تدفع أعمالك نحو المستقبل.",footerLocation:"الخرطوم · السودان",backTop:"العودة للأعلى ↑"
   }
@@ -100,6 +100,51 @@ let currentLang = "en";
 const langToggle = document.getElementById("langToggle");
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
+
+function initMotion() {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  document.documentElement.classList.add("motion-ready");
+  const revealSelectors = [
+    ".hero-copy",
+    ".hero-bottomline",
+    ".intro-strip .strip-inner",
+    ".section-heading",
+    ".service-card",
+    ".team-card",
+    ".team-note",
+    ".work-card",
+    ".step",
+    ".portfolio-disclaimer",
+    ".process-layout > div",
+    ".contact-panel",
+    ".footer-main",
+    ".footer-bottom"
+  ];
+  const revealElements = document.querySelectorAll(revealSelectors.join(","));
+
+  [".service-card", ".team-card", ".work-card", ".step"].forEach(selector => {
+    document.querySelectorAll(selector).forEach((element, index) => {
+      element.style.setProperty("--reveal-delay", `${index * 85}ms`);
+    });
+  });
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+  revealElements.forEach(element => {
+    element.classList.add("reveal");
+    observer.observe(element);
+  });
+}
+
+initMotion();
 
 function setLanguage(lang) {
   currentLang = lang;
@@ -142,11 +187,15 @@ document.getElementById("contactForm").addEventListener("submit", event => {
   event.preventDefault();
   const name = document.getElementById("name").value.trim();
   const reply = document.getElementById("reply").value.trim();
+  const company = document.getElementById("company").value.trim();
+  const location = document.getElementById("location").value.trim();
+  const website = document.getElementById("website").value.trim();
   const service = document.getElementById("service").value;
   const message = document.getElementById("message").value.trim();
   const subject = encodeURIComponent("TechnoNile project inquiry — " + service);
-  const body = encodeURIComponent(`Name: ${name}\nContact: ${reply}\nService: ${service}\n\nProject details:\n${message || "Not provided"}`);
-  const whatsappText = encodeURIComponent(`Hello TechnoNile Solutions,\n\nName: ${name}\nMy contact: ${reply}\nService: ${service}\n\nProject details:\n${message || "Not provided"}`);
+  const businessDetails = `Company: ${company || "Not provided"}\nLocation: ${location || "Not provided"}\nWebsite: ${website || "Not provided"}`;
+  const body = encodeURIComponent(`Name: ${name}\nContact: ${reply}\n${businessDetails}\nService: ${service}\n\nProject details:\n${message || "Not provided"}`);
+  const whatsappText = encodeURIComponent(`Hello TechnoNile Solutions,\n\nName: ${name}\nMy contact: ${reply}\n${businessDetails}\nService: ${service}\n\nProject details:\n${message || "Not provided"}`);
   if (SITE_CONFIG.whatsapp.trim()) {
     window.open(`https://wa.me/${SITE_CONFIG.whatsapp.trim()}?text=${whatsappText}`, "_blank", "noopener");
   } else if (SITE_CONFIG.email.trim()) {
