@@ -49,7 +49,7 @@ const translations = {
     processEyebrow:"HOW WE WORK",processTitle:"Clear process.<br><em>Solid delivery.</em>",processIntro:"Good technology starts with understanding the problem. We keep the process clear from the first conversation to handover.",processCta:"Tell us what you need",
     step1Title:"Understand",step1Desc:"We listen, ask the right questions and define the actual need.",step2Title:"Plan",step2Desc:"We identify the scope, specialists, resources and practical approach.",step3Title:"Build & implement",step3Desc:"The relevant team carries out the work with clear communication.",step4Title:"Handover & support",step4Desc:"We review the result, hand it over and discuss ongoing support.",
     contactEyebrow:"LET’S TALK ABOUT YOUR NEXT STEP",contactTitle:"Get in touch",contactIntro:"We are here to help you succeed. Tell us about your project or idea.",
-    formName:"Full name",formEmail:"Email or phone",formCompany:"Company",formLocation:"Location",formWebsite:"Website",formService:"What do you need?",formMessage:"Tell us about your project or idea",
+    formName:"Full name",formEmail:"Email or phone",formCompany:"Company",formLocation:"Location",formWebsite:"Website (if available)",formService:"What do you need?",formMessage:"Tell us about your project or idea",
     formSubmit:"Prepare inquiry",formHint:"This form prepares a message using your email app or WhatsApp once contact details are configured.",
     footerLine:"Technology that moves business forward.",footerLocation:"KHARTOUM · SUDAN",backTop:"BACK TO TOP ↑"
   },
@@ -90,7 +90,7 @@ const translations = {
     processEyebrow:"كيف نعمل",processTitle:"خطوات واضحة.<br><em>تنفيذ متقن.</em>",processIntro:"تبدأ التقنية الناجحة بفهم المشكلة. نحافظ على وضوح خطوات العمل من أول تواصل وحتى التسليم.",processCta:"أخبرنا بما تحتاج",
     step1Title:"نفهم احتياجك",step1Desc:"نستمع إليك ونطرح الأسئلة المناسبة لتحديد الاحتياج الفعلي.",step2Title:"نخطط",step2Desc:"نحدد نطاق العمل والمختصين والموارد والطريقة العملية للتنفيذ.",step3Title:"ننفذ",step3Desc:"يتولى الفريق المختص تنفيذ العمل مع إبقائك على اطلاع بالتقدم.",step4Title:"نسلم وندعم",step4Desc:"نراجع النتيجة ونسلم المشروع ونناقش الدعم المستمر عند الحاجة.",
     contactEyebrow:"لنتحدث عن خطوتك التالية",contactTitle:"تواصل معنا",contactIntro:"نحن هنا لمساعدتك على النجاح. أخبرنا عن مشروعك أو فكرتك.",
-    formName:"الاسم الكامل",formEmail:"البريد الإلكتروني أو الهاتف",formCompany:"الشركة",formLocation:"الموقع",formWebsite:"الموقع الإلكتروني",formService:"ما الخدمة التي تحتاجها؟",formMessage:"أخبرنا عن مشروعك أو فكرتك",
+    formName:"الاسم الكامل",formEmail:"البريد الإلكتروني أو الهاتف",formCompany:"الشركة",formLocation:"الموقع",formWebsite:"الموقع الإلكتروني (إن وُجد)",formService:"ما الخدمة التي تحتاجها؟",formMessage:"أخبرنا عن مشروعك أو فكرتك",
     formSubmit:"جهّز رسالة الاستفسار",formHint:"بعد إضافة بيانات التواصل، سيجهز النموذج رسالة عبر تطبيق البريد أو واتساب.",
     footerLine:"حلول تقنية تدفع أعمالك نحو المستقبل.",footerLocation:"الخرطوم · السودان",backTop:"العودة للأعلى ↑"
   }
