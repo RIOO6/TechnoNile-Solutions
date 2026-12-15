@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 
 :root {
-    --bg: #071426;
-    --bg2: #0a1b30;
-    --panel: #0d2037;
-    --panel2: #102943;
-    --line: rgba(154, 190, 220, .15);
-    --text: #f2f7fb;
-    --muted: #9aadc0;
-    --cyan: #20c9ef;
-    --blue: #1688e8;
-    --lime: #a8f0d0;
+    --bg: #f5f8fc;
+    --bg2: #edf4f8;
+    --panel: #ffffff;
+    --panel2: #e8f2f7;
+    --line: rgba(26, 63, 88, .14);
+    --text: #173248;
+    --muted: #536d80;
+    --cyan: #087f9f;
+    --blue: #2674c8;
+    --lime: #b8efdd;
     --font: 'DM Sans', sans-serif;
     --arabic: 'IBM Plex Sans Arabic', sans-serif;
     --wrap: 1160px
@@ -1640,6 +1640,7 @@ body[dir="rtl"] .visual-caption {
     .hero-visual {
         width: 100%;
         height: 400px;
+        overflow: hidden;
         transform: scale(.92);
         transform-origin: center top;
         margin-top: 10px;
@@ -1856,5 +1857,212 @@ body[dir="rtl"] .visual-caption {
 
     .contact-copy h2 {
         font-size: 43px
+    }
+}
+
+.site-header {
+    background: rgba(255, 255, 255, .92)
+}
+
+.brand-name small,
+.main-nav {
+    color: #536d80
+}
+
+.nav-contact {
+    color: var(--text) !important
+}
+
+.hero-lead,
+.section-heading>p,
+.team-card-body p,
+.work-info p,
+.process-intro,
+.step p,
+.contact-copy>p {
+    color: var(--muted)
+}
+
+.hero-proof p {
+    color: #60798b
+}
+
+.proof-avatars span {
+    border-color: var(--bg);
+    color: #fff
+}
+
+.hero-bottomline {
+    color: #668195
+}
+
+.core-word {
+    color: #f2f7fb
+}
+
+.float-tag {
+    background: rgba(255, 255, 255, .97);
+    border-color: rgba(8, 127, 159, .22);
+    box-shadow: 0 15px 35px rgba(29, 66, 91, .12)
+}
+
+.float-tag small {
+    color: #60798b
+}
+
+.intro-strip {
+    background: #e8f2f7
+}
+
+.strip-label,
+.strip-index {
+    color: #587386
+}
+
+.strip-inner p {
+    flex: 1;
+    max-width: 790px;
+    color: #29485d;
+    font-size: 16px;
+    line-height: 1.75
+}
+
+.strip-inner strong {
+    color: var(--text)
+}
+
+.service-card {
+    background: linear-gradient(145deg, #fff, #f8fbfd)
+}
+
+.service-featured {
+    background: linear-gradient(135deg, #eaf5fa, #fff)
+}
+
+.card-top {
+    color: #60798b
+}
+
+.service-card>p {
+    color: #536d80
+}
+
+.service-card li {
+    color: #38556a;
+    font-size: 11px
+}
+
+.team-section,
+.process-section {
+    background: #edf4f8
+}
+
+.team-card,
+.work-card {
+    background: #fff
+}
+
+.team-meta span:last-child {
+    color: #60798b
+}
+
+.team-card-body p {
+    color: #536d80
+}
+
+.team-note {
+    border-color: rgba(8, 127, 159, .2);
+    background: rgba(255, 255, 255, .7)
+}
+
+.team-note p {
+    color: #536d80
+}
+
+.team-note strong {
+    color: var(--text)
+}
+
+.work-info p {
+    color: #536d80
+}
+
+.portfolio-disclaimer {
+    color: #60798b
+}
+
+.process-intro,
+.step p {
+    color: #536d80
+}
+
+.step>i {
+    color: #3986a0
+}
+
+.button-outline {
+    color: var(--text)
+}
+
+.contact-panel {
+    background: linear-gradient(120deg, #eaf5fa, #fff);
+    border-color: rgba(8, 127, 159, .22)
+}
+
+.contact-copy>p {
+    color: #536d80
+}
+
+.contact-direct small,
+.contact-form label>span {
+    color: #526e82
+}
+
+.contact-form {
+    background: rgba(255, 255, 255, .8)
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    background: #f7fafc;
+    border-color: rgba(26, 63, 88, .2);
+    color: var(--text)
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #718797
+}
+
+.contact-form select option {
+    background: #fff;
+    color: var(--text)
+}
+
+.form-hint {
+    color: #60798b
+}
+
+.site-footer {
+    background: #e8f0f5
+}
+
+.footer-main>p,
+.footer-links {
+    color: #536d80
+}
+
+.footer-bottom {
+    color: #60798b
+}
+
+.footer-bottom a {
+    color: #38556a
+}
+
+@media(max-width:700px) {
+    .main-nav {
+        background: #fff
     }
 }

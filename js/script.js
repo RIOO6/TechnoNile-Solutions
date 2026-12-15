@@ -13,14 +13,22 @@ const SITE_CONFIG = {
 
 const translations = {
   en: {
-    navServices:"Services",navTeams:"Our teams",navWork:"Our work",navAbout:"About",navContact:"Let’s talk",
-    eyebrow:"YOUR TECHNOLOGY PARTNER",heroTitle:"Build smarter.<br><em>Connect better.</em><br>Move forward.",
-    heroLead:"From powerful websites to dependable network infrastructure, we bring the people and technical expertise together to make your next step possible.",
-    heroCta:"Start a project",heroExplore:"Explore what we do",heroProof:"Two specialized teams. One reliable partner.",
+    navServices:"Our work",navTeams:"Our teams",navWork:"Our work",navAbout:"About",navContact:"Let’s talk",navContactDetails:"Contact info",
+    eyebrow:"BUSINESS DEVELOPMENT & DIGITAL TRANSFORMATION",heroTitle:"Technology that<br><em>moves business</em><br>forward.",
+    heroLead:"We help businesses and institutions improve operations, strengthen their market presence and unlock growth through integrated business and technology solutions.",
+    heroCta:"Start a project",heroExplore:"Explore what we do",heroProof:"Business insight and technology, working together.",
     coreLabel:"CONNECTED CAPABILITIES",coreSub:"DIGITAL × INFRASTRUCTURE",tagWeb:"Web systems",tagWebSmall:"Designed to perform",tagNetwork:"Network infrastructure",tagNetworkSmall:"Built to connect",
-    heroBottom:"WEB DEVELOPMENT&nbsp;&nbsp; / &nbsp;&nbsp;DIGITAL SYSTEMS&nbsp;&nbsp; / &nbsp;&nbsp;NETWORK INFRASTRUCTURE",
-    stripLabel:"THE TECHNONILE APPROACH",stripText:"Technology works best when <strong>every part works together.</strong>",
-    servicesEyebrow:"WHAT WE DO",servicesTitle:"Practical expertise.<br><em>Connected solutions.</em>",servicesIntro:"We combine software development and technical infrastructure to help organizations operate, communicate and grow with confidence.",
+    heroBottom:"BUSINESS DIGITIZATION / DIGITAL PRESENCE / TECHNOLOGY / BUSINESS IMPROVEMENT",
+    stripLabel:"OUR MISSION",stripText:"To help businesses and institutions improve their operations, strengthen their market presence and unlock growth opportunities through integrated business and technology solutions.",
+    servicesEyebrow:"OUR FOUR AREAS OF WORK",servicesTitle:"Business meets technology.<br><em>Progress follows.</em>",servicesIntro:"From modernizing operations to improving market presence, we connect practical business expertise with the right technology.",
+    serviceDigitization:"Business Digitization",digitizationDesc:"Modernize the way work is managed with organized digital processes and information.",
+    digitizationItem1:"Modern administrative processes",digitizationItem2:"Digital records & information",digitizationItem3:"Connected workflows",digitizationItem4:"Management systems & dashboards",
+    servicePresence:"Digital Presence & Branding",presenceDesc:"Build a clear, consistent identity and communicate effectively with your audience.",
+    presenceItem1:"Visual identity & branding",presenceItem2:"Company profiles",presenceItem3:"Websites & digital channels",presenceItem4:"Customer communication",
+    serviceTechnology:"Technology & Infrastructure",technologyDesc:"Dependable technology foundations and hands-on technical expertise for your organization.",
+    technologyItem1:"Software development",technologyItem2:"IT systems & infrastructure",technologyItem3:"Networking & connectivity",technologyItem4:"Technical support",
+    serviceImprovement:"Business Improvement",improvementDesc:"Turn operational challenges into practical changes that help your organization perform better.",
+    improvementItem1:"Identify operational weaknesses",improvementItem2:"Practical improvement solutions",improvementItem3:"More efficient processes",improvementItem4:"Stronger organizational performance",
     serviceWeb:"Web development",serviceWebDesc:"Purpose-built websites and web applications that make your organization easier to find, use and work with.",
     webItem1:"Business & organization websites",webItem2:"Custom web applications",webItem3:"Registration & management systems",webItem4:"Databases, dashboards & integrations",
     serviceNetwork:"Network infrastructure",serviceNetworkDesc:"Professional network planning, installation and configuration delivered by our specialized networking team.",
@@ -29,9 +37,9 @@ const translations = {
     sysItem1:"Data & record management",sysItem2:"Admin panels & reporting",sysItem3:"Online forms & registrations",sysItem4:"Workflow digitization",
     serviceSupport:"IT support & services",serviceSupportDesc:"Practical assistance to keep your digital tools and workplace technology working reliably.",
     supItem1:"Technical troubleshooting",supItem2:"Hardware & software support",supItem3:"Setup, deployment & maintenance",supItem4:"Technology consulting",
-    teamEyebrow:"SPECIALIZED PEOPLE",teamTitle:"Different disciplines.<br><em>One coordinated team.</em>",teamIntro:"Our model brings dedicated specialists together under one point of contact, so each part of your project is handled by people focused on that discipline.",
-    teamWebLabel:"SPECIALIZED TEAM 01",teamWeb:"Web development team",teamWebDesc:"Developers focused on responsive interfaces, backend logic, databases and tailored digital products.",
-    teamNetLabel:"SPECIALIZED TEAM 02",teamNet:"Network infrastructure team",teamNetDesc:"Networking specialists focused on planning, physical installation, device configuration and reliable connectivity.",
+    teamEyebrow:"CONNECTED EXPERTISE",teamTitle:"Different disciplines.<br><em>One coordinated team.</em>",teamIntro:"We bring business and technology expertise together under one point of contact, matching the right specialists to each organization's needs.",
+    teamWebLabel:"DELIVERY DISCIPLINE 01",teamWeb:"Web development team",teamWebDesc:"Developers focused on responsive interfaces, backend logic, databases and tailored digital products.",
+    teamNetLabel:"DELIVERY DISCIPLINE 02",teamNet:"Network infrastructure team",teamNetDesc:"Networking specialists focused on planning, physical installation, device configuration and reliable connectivity.",
     discussTeam:"Discuss a web project",discussNetwork:"Discuss a network project",teamNote:"<strong>One conversation. The right expertise.</strong> We coordinate the work, connect you with the right specialists and keep the project moving.",
     workEyebrow:"SELECTED CAPABILITIES",workTitle:"From idea to<br><em>working solution.</em>",workIntro:"A glimpse of the types of digital products and technical work we can deliver. Replace these examples with approved client projects as your portfolio grows.",
     workType1:"DIGITAL PLATFORMS",workTitle1:"Registration & management systems",workDesc1:"Structured data capture, administration and reporting in one connected application.",
@@ -46,14 +54,22 @@ const translations = {
     footerLine:"Technology that moves business forward.",footerLocation:"KHARTOUM · SUDAN",backTop:"BACK TO TOP ↑"
   },
   ar: {
-    navServices:"خدماتنا",navTeams:"فرق العمل",navWork:"أعمالنا",navAbout:"منهجيتنا",navContact:"تواصل معنا",
-    eyebrow:"شريكك التقني",heroTitle:"نبني بذكاء.<br><em>نربط بكفاءة.</em><br>ونمضي للأمام.",
-    heroLead:"من المواقع الإلكترونية المتطورة إلى البنية التحتية الموثوقة للشبكات، نجمع الخبرات الفنية المتخصصة لنساعد أعمالك على اتخاذ خطوتها التالية.",
-    heroCta:"ابدأ مشروعك",heroExplore:"اكتشف خدماتنا",heroProof:"فريقان متخصصان. شريك واحد موثوق.",
+    navServices:"مجالات عملنا",navTeams:"فرق العمل",navWork:"أعمالنا",navAbout:"منهجيتنا",navContact:"تواصل معنا",navContactDetails:"معلومات التواصل",
+    eyebrow:"تطوير الأعمال والتحول الرقمي",heroTitle:"تقنية تدفع<br><em>أعمالك إلى</em><br>الأمام.",
+    heroLead:"نساعد الشركات والمؤسسات على تطوير عملياتها وتعزيز حضورها في السوق وفتح آفاق للنمو عبر حلول متكاملة للأعمال والتقنية.",
+    heroCta:"ابدأ مشروعك",heroExplore:"اكتشف مجالات عملنا",heroProof:"خبرة الأعمال والتقنية تعملان معاً.",
     coreLabel:"قدرات تقنية متكاملة",coreSub:"حلول رقمية × بنية تحتية",tagWeb:"الأنظمة والمواقع",tagWebSmall:"مصممة لتؤدي بكفاءة",tagNetwork:"البنية التحتية للشبكات",tagNetworkSmall:"اتصال يعتمد عليه",
-    heroBottom:"تطوير المواقع&nbsp;&nbsp; / &nbsp;&nbsp;الأنظمة الرقمية&nbsp;&nbsp; / &nbsp;&nbsp;بنية الشبكات",
-    stripLabel:"منهجية تكنو نايل",stripText:"تعمل التقنية بأفضل صورة عندما <strong>تتكامل جميع أجزائها.</strong>",
-    servicesEyebrow:"ماذا نقدم",servicesTitle:"خبرة عملية.<br><em>حلول مترابطة.</em>",servicesIntro:"نجمع بين تطوير البرمجيات والبنية التحتية التقنية لمساعدة المؤسسات على العمل والتواصل والنمو بثقة.",
+    heroBottom:"رقمنة الأعمال / الحضور الرقمي / التقنية / تطوير الأعمال",
+    stripLabel:"رسالتنا",stripText:"مساعدة الشركات والمؤسسات على تطوير عملياتها وتعزيز حضورها في السوق وفتح آفاق للنمو عبر حلول متكاملة للأعمال والتقنية.",
+    servicesEyebrow:"مجالات عملنا الأربعة",servicesTitle:"الأعمال تلتقي بالتقنية.<br><em>ومنها يبدأ التقدم.</em>",servicesIntro:"من تحديث العمليات إلى تعزيز الحضور في السوق، نربط الخبرة العملية في الأعمال بالتقنية المناسبة.",
+    serviceDigitization:"رقمنة الأعمال",digitizationDesc:"تحديث أساليب إدارة العمل من خلال إجراءات ومعلومات رقمية منظمة.",
+    digitizationItem1:"تحديث الإجراءات الإدارية",digitizationItem2:"السجلات والمعلومات الرقمية",digitizationItem3:"مسارات عمل مترابطة",digitizationItem4:"أنظمة الإدارة ولوحات المعلومات",
+    servicePresence:"الحضور الرقمي والهوية التجارية",presenceDesc:"بناء هوية واضحة ومتسقة والتواصل بفاعلية مع جمهورك.",
+    presenceItem1:"الهوية البصرية والعلامة التجارية",presenceItem2:"الملفات التعريفية للشركات",presenceItem3:"المواقع والقنوات الرقمية",presenceItem4:"التواصل مع العملاء",
+    serviceTechnology:"التقنية والبنية التحتية",technologyDesc:"أسس تقنية موثوقة وخبرات عملية تلبي احتياجات مؤسستك.",
+    technologyItem1:"تطوير البرمجيات",technologyItem2:"أنظمة وتقنية المعلومات",technologyItem3:"الشبكات والاتصال",technologyItem4:"الدعم الفني",
+    serviceImprovement:"تطوير الأعمال",improvementDesc:"تحويل التحديات التشغيلية إلى تغييرات عملية تساعد مؤسستك على تحسين أدائها.",
+    improvementItem1:"تحديد نقاط الضعف التشغيلية",improvementItem2:"حلول عملية للتحسين",improvementItem3:"إجراءات أكثر كفاءة",improvementItem4:"تعزيز الأداء المؤسسي",
     serviceWeb:"تطوير المواقع والويب",serviceWebDesc:"مواقع وتطبيقات ويب مصممة لتسهيل وصول العملاء إلى مؤسستك والتفاعل معها.",
     webItem1:"مواقع الشركات والمؤسسات",webItem2:"تطبيقات ويب مخصصة",webItem3:"أنظمة التسجيل والإدارة",webItem4:"قواعد البيانات ولوحات التحكم والربط",
     serviceNetwork:"البنية التحتية للشبكات",serviceNetworkDesc:"تخطيط وتركيب وتهيئة الشبكات باحترافية من خلال فريقنا المتخصص في الشبكات.",
@@ -62,9 +78,9 @@ const translations = {
     sysItem1:"إدارة البيانات والسجلات",sysItem2:"لوحات الإدارة والتقارير",sysItem3:"النماذج والتسجيل الإلكتروني",sysItem4:"رقمنة إجراءات العمل",
     serviceSupport:"خدمات ودعم تقنية المعلومات",serviceSupportDesc:"مساعدة عملية لضمان عمل أدواتك الرقمية وتقنيات مكان العمل بصورة موثوقة.",
     supItem1:"تشخيص المشكلات التقنية",supItem2:"دعم الأجهزة والبرمجيات",supItem3:"الإعداد والتشغيل والصيانة",supItem4:"الاستشارات التقنية",
-    teamEyebrow:"خبرات متخصصة",teamTitle:"تخصصات مختلفة.<br><em>فريق واحد متكامل.</em>",teamIntro:"نجمع المختصين في فرق واضحة ضمن نقطة تواصل واحدة، ليُنفذ كل جزء من مشروعك بواسطة أشخاص يركزون على مجالهم.",
-    teamWebLabel:"الفريق المتخصص 01",teamWeb:"فريق تطوير المواقع",teamWebDesc:"مطورون متخصصون في واجهات المواقع، والبرمجة الخلفية، وقواعد البيانات، والمنتجات الرقمية المصممة حسب الحاجة.",
-    teamNetLabel:"الفريق المتخصص 02",teamNet:"فريق البنية التحتية للشبكات",teamNetDesc:"مختصون في تخطيط الشبكات وتركيبها ميدانياً وتهيئة أجهزتها وتوفير اتصال مستقر.",
+    teamEyebrow:"خبرات متكاملة",teamTitle:"تخصصات مختلفة.<br><em>فريق واحد متكامل.</em>",teamIntro:"نجمع خبرات الأعمال والتقنية ضمن نقطة تواصل واحدة، ونختار المختصين المناسبين لاحتياجات كل مؤسسة.",
+    teamWebLabel:"مجال التنفيذ 01",teamWeb:"فريق تطوير المواقع",teamWebDesc:"مطورون متخصصون في واجهات المواقع، والبرمجة الخلفية، وقواعد البيانات، والمنتجات الرقمية المصممة حسب الحاجة.",
+    teamNetLabel:"مجال التنفيذ 02",teamNet:"فريق البنية التحتية للشبكات",teamNetDesc:"مختصون في تخطيط الشبكات وتركيبها ميدانياً وتهيئة أجهزتها وتوفير اتصال مستقر.",
     discussTeam:"ناقش مشروع موقع إلكتروني",discussNetwork:"ناقش مشروع شبكة",teamNote:"<strong>تواصل واحد. الخبرة المناسبة.</strong> ننسق العمل ونربطك بالمختصين المناسبين ونتابع تقدم المشروع.",
     workEyebrow:"نماذج من قدراتنا",workTitle:"من الفكرة إلى<br><em>حل يعمل فعلياً.</em>",workIntro:"لمحة عن أنواع المنتجات الرقمية والأعمال التقنية التي يمكننا تنفيذها. استبدل هذه النماذج بمشاريع عملاء موثقة ومعتمدة مع نمو معرض أعمالك.",
     workType1:"منصات رقمية",workTitle1:"أنظمة التسجيل والإدارة",workDesc1:"جمع منظم للبيانات وإدارتها وإعداد التقارير من خلال تطبيق واحد مترابط.",
@@ -104,10 +120,10 @@ function setLanguage(lang) {
   document.getElementById("name").placeholder = isArabic ? "الاسم" : "Name";
   document.getElementById("reply").placeholder = isArabic ? "كيف يمكننا التواصل معك؟" : "How can we reach you?";
   document.getElementById("message").placeholder = isArabic ? "اكتب نبذة قصيرة عن مشروعك..." : "A short description of your project...";
-  document.title = isArabic ? "تكنو نايل للحلول التقنية | حلول تقنية تدفع أعمالك للأمام" : "TechnoNile Solutions | Technology that moves business forward";
+  document.title = isArabic ? "تكنو نايل للحلول | تطوير الأعمال والتحول الرقمي" : "TechnoNile Solutions | Business Development & Digital Transformation";
   document.querySelectorAll(".contact-form select option").forEach((option, index) => {
-    const arOptions = ["تطوير المواقع والويب","البنية التحتية للشبكات","الأنظمة الرقمية","دعم تقنية المعلومات","أخرى / لست متأكداً"];
-    const enOptions = ["Web development","Network infrastructure","Digital systems","IT support","Other / Not sure"];
+    const arOptions = ["رقمنة الأعمال","الحضور الرقمي والهوية التجارية","التقنية والبنية التحتية","تطوير الأعمال","أخرى / لست متأكداً"];
+    const enOptions = ["Business Digitization","Digital Presence & Branding","Technology & Infrastructure","Business Improvement","Other / Not sure"];
     option.textContent = isArabic ? arOptions[index] : enOptions[index];
   });
 }
