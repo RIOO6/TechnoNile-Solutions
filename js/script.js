@@ -15,16 +15,16 @@ const translations = {
   en: {
     navServices:"Our work",navTeams:"Our teams",navWork:"Our work",navAbout:"About",navContact:"Let’s talk",navContactDetails:"Contact info",
     eyebrow:"BUSINESS DEVELOPMENT & DIGITAL TRANSFORMATION",heroTitle:"Technology that<br><em>moves business</em><br>forward.",
-    heroLead:"We help businesses and institutions improve operations, strengthen their market presence and unlock growth through integrated business and technology solutions.",
-    heroCta:"Start a project",heroExplore:"Explore what we do",heroProof:"Business insight and technology, working together.",
+    heroLead:"TechnoNile is a business development and digital solutions company. We help businesses improve overall performance through a stronger professional image, a clearer digital presence and modernized operations.",
+    heroCta:"Start a project",heroExplore:"Explore what we do",heroProof:"More organized. More professional. More accessible. Better equipped to grow.",
     coreLabel:"CONNECTED CAPABILITIES",coreSub:"DIGITAL × INFRASTRUCTURE",tagWeb:"Web systems",tagWebSmall:"Designed to perform",tagNetwork:"Network infrastructure",tagNetworkSmall:"Built to connect",
     heroBottom:"BUSINESS DIGITIZATION / DIGITAL PRESENCE / TECHNOLOGY / BUSINESS IMPROVEMENT",
     stripLabel:"OUR MISSION",stripText:"To help businesses and institutions improve their operations, strengthen their market presence and unlock growth opportunities through integrated business and technology solutions.",
-    servicesEyebrow:"OUR FOUR AREAS OF WORK",servicesTitle:"Business meets technology.<br><em>Progress follows.</em>",servicesIntro:"From modernizing operations to improving market presence, we connect practical business expertise with the right technology.",
+    servicesEyebrow:"OUR FOUR AREAS OF WORK",servicesTitle:"Business meets technology.<br><em>Progress follows.</em>",servicesIntro:"We combine branding and design, website and software development, business process digitization and IT infrastructure to create solutions tailored to each organization's needs.",
     serviceDigitization:"Business Digitization",digitizationDesc:"Modernize the way work is managed with organized digital processes and information.",
     digitizationItem1:"Modern administrative processes",digitizationItem2:"Digital records & information",digitizationItem3:"Connected workflows",digitizationItem4:"Management systems & dashboards",
-    servicePresence:"Digital Presence & Branding",presenceDesc:"Build a clear, consistent identity and communicate effectively with your audience.",
-    presenceItem1:"Visual identity & branding",presenceItem2:"Company profiles",presenceItem3:"Websites & digital channels",presenceItem4:"Customer communication",
+    servicePresence:"Digital Presence & Branding",presenceDesc:"We create visual identities, brand materials and digital experiences that help your organization communicate with confidence.",
+    presenceItem1:"Graphic design & visual identity",presenceItem2:"Company profiles & brand materials",presenceItem3:"Websites & digital channels",presenceItem4:"Customer communication",
     serviceTechnology:"Technology & Infrastructure",technologyDesc:"Dependable technology foundations and hands-on technical expertise for your organization.",
     technologyItem1:"Software development",technologyItem2:"IT systems & infrastructure",technologyItem3:"Networking & connectivity",technologyItem4:"Technical support",
     serviceImprovement:"Business Improvement",improvementDesc:"Turn operational challenges into practical changes that help your organization perform better.",
@@ -40,7 +40,8 @@ const translations = {
     teamEyebrow:"CONNECTED EXPERTISE",teamTitle:"Different disciplines.<br><em>One coordinated team.</em>",teamIntro:"We bring business and technology expertise together under one point of contact, matching the right specialists to each organization's needs.",
     teamWebLabel:"DELIVERY DISCIPLINE 01",teamWeb:"Web development team",teamWebDesc:"Developers focused on responsive interfaces, backend logic, databases and tailored digital products.",
     teamNetLabel:"DELIVERY DISCIPLINE 02",teamNet:"Network infrastructure team",teamNetDesc:"Networking specialists focused on planning, physical installation, device configuration and reliable connectivity.",
-    discussTeam:"Discuss a web project",discussNetwork:"Discuss a network project",teamNote:"<strong>One conversation. The right expertise.</strong> We coordinate the work, connect you with the right specialists and keep the project moving.",
+    teamBrandLabel:"DELIVERY DISCIPLINE 03",teamBrand:"Digital presence & branding team",teamBrandDesc:"Designers and brand specialists creating visual identities, brand materials, company profiles and digital experiences.",
+    discussTeam:"Discuss a web project",discussNetwork:"Discuss a network project",discussBrand:"Discuss a branding project",teamNote:"<strong>One conversation. The right expertise.</strong> We coordinate the work, connect you with the right specialists and keep the project moving.",
     workEyebrow:"SELECTED CAPABILITIES",workTitle:"From idea to<br><em>working solution.</em>",workIntro:"A glimpse of the types of digital products and technical work we can deliver. Replace these examples with approved client projects as your portfolio grows.",
     workType1:"DIGITAL PLATFORMS",workTitle1:"Registration & management systems",workDesc1:"Structured data capture, administration and reporting in one connected application.",
     workType2:"WEB EXPERIENCES",workTitle2:"Business & organization websites",workDesc2:"Responsive websites that communicate clearly and build credibility.",
@@ -56,16 +57,16 @@ const translations = {
   ar: {
     navServices:"مجالات عملنا",navTeams:"فرق العمل",navWork:"أعمالنا",navAbout:"منهجيتنا",navContact:"تواصل معنا",navContactDetails:"معلومات التواصل",
     eyebrow:"تطوير الأعمال والتحول الرقمي",heroTitle:"تقنية تدفع<br><em>أعمالك إلى</em><br>الأمام.",
-    heroLead:"نساعد الشركات والمؤسسات على تطوير عملياتها وتعزيز حضورها في السوق وفتح آفاق للنمو عبر حلول متكاملة للأعمال والتقنية.",
-    heroCta:"ابدأ مشروعك",heroExplore:"اكتشف مجالات عملنا",heroProof:"خبرة الأعمال والتقنية تعملان معاً.",
+    heroLead:"تكنو نايل شركة متخصصة في تطوير الأعمال والحلول الرقمية. نساعد الشركات على تحسين أدائها العام من خلال تطوير صورتها المهنية وتعزيز حضورها الرقمي وتحديث أساليب إدارة عملياتها.",
+    heroCta:"ابدأ مشروعك",heroExplore:"اكتشف مجالات عملنا",heroProof:"أعمال أكثر تنظيماً واحترافية وسهولة في الوصول، واستعداداً أفضل للنمو.",
     coreLabel:"قدرات تقنية متكاملة",coreSub:"حلول رقمية × بنية تحتية",tagWeb:"الأنظمة والمواقع",tagWebSmall:"مصممة لتؤدي بكفاءة",tagNetwork:"البنية التحتية للشبكات",tagNetworkSmall:"اتصال يعتمد عليه",
     heroBottom:"رقمنة الأعمال / الحضور الرقمي / التقنية / تطوير الأعمال",
     stripLabel:"رسالتنا",stripText:"مساعدة الشركات والمؤسسات على تطوير عملياتها وتعزيز حضورها في السوق وفتح آفاق للنمو عبر حلول متكاملة للأعمال والتقنية.",
-    servicesEyebrow:"مجالات عملنا الأربعة",servicesTitle:"الأعمال تلتقي بالتقنية.<br><em>ومنها يبدأ التقدم.</em>",servicesIntro:"من تحديث العمليات إلى تعزيز الحضور في السوق، نربط الخبرة العملية في الأعمال بالتقنية المناسبة.",
+    servicesEyebrow:"مجالات عملنا الأربعة",servicesTitle:"الأعمال تلتقي بالتقنية.<br><em>ومنها يبدأ التقدم.</em>",servicesIntro:"نجمع بين بناء العلامات التجارية والتصميم، وتطوير المواقع والبرمجيات، ورقمنة إجراءات العمل، والبنية التحتية لتقنية المعلومات لتقديم حلول تناسب احتياجات كل مؤسسة.",
     serviceDigitization:"رقمنة الأعمال",digitizationDesc:"تحديث أساليب إدارة العمل من خلال إجراءات ومعلومات رقمية منظمة.",
     digitizationItem1:"تحديث الإجراءات الإدارية",digitizationItem2:"السجلات والمعلومات الرقمية",digitizationItem3:"مسارات عمل مترابطة",digitizationItem4:"أنظمة الإدارة ولوحات المعلومات",
-    servicePresence:"الحضور الرقمي والهوية التجارية",presenceDesc:"بناء هوية واضحة ومتسقة والتواصل بفاعلية مع جمهورك.",
-    presenceItem1:"الهوية البصرية والعلامة التجارية",presenceItem2:"الملفات التعريفية للشركات",presenceItem3:"المواقع والقنوات الرقمية",presenceItem4:"التواصل مع العملاء",
+    servicePresence:"الحضور الرقمي والهوية التجارية",presenceDesc:"نصمم الهويات البصرية والمواد التعريفية والتجارب الرقمية لمساعدة مؤسستك على التواصل بثقة.",
+    presenceItem1:"التصميم الجرافيكي والهوية البصرية",presenceItem2:"الملفات التعريفية ومواد العلامة التجارية",presenceItem3:"المواقع والقنوات الرقمية",presenceItem4:"التواصل مع العملاء",
     serviceTechnology:"التقنية والبنية التحتية",technologyDesc:"أسس تقنية موثوقة وخبرات عملية تلبي احتياجات مؤسستك.",
     technologyItem1:"تطوير البرمجيات",technologyItem2:"أنظمة وتقنية المعلومات",technologyItem3:"الشبكات والاتصال",technologyItem4:"الدعم الفني",
     serviceImprovement:"تطوير الأعمال",improvementDesc:"تحويل التحديات التشغيلية إلى تغييرات عملية تساعد مؤسستك على تحسين أدائها.",
@@ -81,7 +82,8 @@ const translations = {
     teamEyebrow:"خبرات متكاملة",teamTitle:"تخصصات مختلفة.<br><em>فريق واحد متكامل.</em>",teamIntro:"نجمع خبرات الأعمال والتقنية ضمن نقطة تواصل واحدة، ونختار المختصين المناسبين لاحتياجات كل مؤسسة.",
     teamWebLabel:"مجال التنفيذ 01",teamWeb:"فريق تطوير المواقع",teamWebDesc:"مطورون متخصصون في واجهات المواقع، والبرمجة الخلفية، وقواعد البيانات، والمنتجات الرقمية المصممة حسب الحاجة.",
     teamNetLabel:"مجال التنفيذ 02",teamNet:"فريق البنية التحتية للشبكات",teamNetDesc:"مختصون في تخطيط الشبكات وتركيبها ميدانياً وتهيئة أجهزتها وتوفير اتصال مستقر.",
-    discussTeam:"ناقش مشروع موقع إلكتروني",discussNetwork:"ناقش مشروع شبكة",teamNote:"<strong>تواصل واحد. الخبرة المناسبة.</strong> ننسق العمل ونربطك بالمختصين المناسبين ونتابع تقدم المشروع.",
+    teamBrandLabel:"مجال التنفيذ 03",teamBrand:"فريق الحضور الرقمي والهوية التجارية",teamBrandDesc:"مصممون ومتخصصون في العلامات التجارية لإنشاء الهويات البصرية والمواد التعريفية للشركات والتجارب الرقمية.",
+    discussTeam:"ناقش مشروع موقع إلكتروني",discussNetwork:"ناقش مشروع شبكة",discussBrand:"ناقش مشروع هوية تجارية",teamNote:"<strong>تواصل واحد. الخبرة المناسبة.</strong> ننسق العمل ونربطك بالمختصين المناسبين ونتابع تقدم المشروع.",
     workEyebrow:"نماذج من قدراتنا",workTitle:"من الفكرة إلى<br><em>حل يعمل فعلياً.</em>",workIntro:"لمحة عن أنواع المنتجات الرقمية والأعمال التقنية التي يمكننا تنفيذها. استبدل هذه النماذج بمشاريع عملاء موثقة ومعتمدة مع نمو معرض أعمالك.",
     workType1:"منصات رقمية",workTitle1:"أنظمة التسجيل والإدارة",workDesc1:"جمع منظم للبيانات وإدارتها وإعداد التقارير من خلال تطبيق واحد مترابط.",
     workType2:"تجارب الويب",workTitle2:"مواقع الشركات والمؤسسات",workDesc2:"مواقع متجاوبة تعرض المعلومات بوضوح وتعزز المصداقية.",
@@ -167,8 +169,8 @@ function setLanguage(lang) {
   document.getElementById("message").placeholder = isArabic ? "اكتب نبذة قصيرة عن مشروعك..." : "A short description of your project...";
   document.title = isArabic ? "تكنو نايل للحلول | تطوير الأعمال والتحول الرقمي" : "TechnoNile Solutions | Business Development & Digital Transformation";
   document.querySelectorAll(".contact-form select option").forEach((option, index) => {
-    const arOptions = ["رقمنة الأعمال","الحضور الرقمي والهوية التجارية","التقنية والبنية التحتية","تطوير الأعمال","أخرى / لست متأكداً"];
-    const enOptions = ["Business Digitization","Digital Presence & Branding","Technology & Infrastructure","Business Improvement","Other / Not sure"];
+    const arOptions = ["رقمنة الأعمال","الحضور الرقمي والهوية التجارية","التصميم الجرافيكي","التقنية والبنية التحتية","تطوير الأعمال","أخرى / لست متأكداً"];
+    const enOptions = ["Business Digitization","Digital Presence & Branding","Graphic design","Technology & Infrastructure","Business Improvement","Other / Not sure"];
     option.textContent = isArabic ? arOptions[index] : enOptions[index];
   });
 }

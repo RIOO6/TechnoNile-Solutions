@@ -683,7 +683,7 @@ body[dir="rtl"] .service-card li:before {
 
 .team-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px
 }
 
@@ -700,12 +700,99 @@ body[dir="rtl"] .service-card li:before {
 }
 
 .web-visual:before,
-.net-visual:before {
+.net-visual:before,
+.brand-visual:before {
     content: "";
     position: absolute;
     inset: 0;
     background-image: linear-gradient(rgba(54, 159, 201, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(54, 159, 201, .08) 1px, transparent 1px);
     background-size: 25px 25px
+}
+
+.brand-visual {
+    background: radial-gradient(ellipse at 50% 50%, #344d83, #101f38 70%)
+}
+
+.brand-board {
+    position: absolute;
+    top: 42px;
+    left: 18%;
+    width: 64%;
+    min-height: 135px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 54px 1fr;
+    align-items: center;
+    gap: 10px 12px;
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, .24);
+    transform: rotate(-3deg)
+}
+
+.brand-symbol {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: linear-gradient(135deg, #087f9f, #7662cf);
+    border-radius: 14px 14px 4px 14px;
+    font-size: 17px;
+    font-weight: 800
+}
+
+.brand-board-label {
+    color: #536d80;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 1px
+}
+
+.brand-board-lines {
+    display: grid;
+    gap: 6px
+}
+
+.brand-board-lines i {
+    display: block;
+    width: var(--line-width, 88%);
+    height: 4px;
+    background: #dce5ed;
+    border-radius: 3px
+}
+
+.brand-board-lines i:nth-child(2) {
+    --line-width: 68%
+}
+
+.brand-board-lines i:nth-child(3) {
+    --line-width: 78%
+}
+
+.brand-swatches {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 7px
+}
+
+.brand-swatches i {
+    height: 23px;
+    flex: 1;
+    border-radius: 2px;
+    background: #087f9f
+}
+
+.brand-swatches i:nth-child(2) {
+    background: #7662cf
+}
+
+.brand-swatches i:nth-child(3) {
+    background: #f1a767
+}
+
+.brand-swatches i:nth-child(4) {
+    background: #d7eddf
 }
 
 .window-bar {
@@ -1539,6 +1626,10 @@ body[dir="rtl"] .visual-caption {
 @media(max-width:900px) {
     .main-nav {
         gap: 18px
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
     }
 
     .hero {
